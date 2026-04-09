@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://bwm3b1ryx4bob"]
+
+[ext_resource type="Script" uid="uid://csx8as0lne6ek" path="res://script/btn_settings.gd" id="1_4btvs"]
+[ext_resource type="Script" uid="uid://boymextmcvvp" path="res://script/quit.gd" id="1_fhoep"]
+[ext_resource type="Script" uid="uid://bwhr30an8bvi2" path="res://script/continuebtn.gd" id="1_v8ol4"]
+
+[node name="Control" type="Control" unique_id=1697056320]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v8ol4")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=157543992]
+layout_mode = 0
+offset_right = 1160.0
+offset_bottom = 647.0
+color = Color(0.44705883, 0.31764707, 0.6313726, 0.654902)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=117114154]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.24000001
+anchor_bottom = 0.13000001
+offset_left = 62.0
+offset_top = -253.0
+offset_right = 229.51999
+offset_bottom = 471.76
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=654488269]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1184140923]
+layout_mode = 2
+theme_override_font_sizes/font_size = 51
+text = "GRAVE HARVEST"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CenterContainer2" type="CenterContainer" parent="." unique_id=730188246]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 240.0
+offset_right = 280.0
+offset_bottom = 474.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer2" unique_id=815784342]
+layout_mode = 2
+theme_override_constants/separation = 9
+
+[node name="btn_continue" type="Button" parent="CenterContainer2/VBoxContainer" unique_id=1845333977]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Devam Et"
+
+[node name="btn_newgame" type="Button" parent="CenterContainer2/VBoxContainer" unique_id=719543782]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Yeni Oyun"
+
+[node name="btn_loadgame" type="Button" parent="CenterContainer2/VBoxContainer" unique_id=443071782]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Yükle"
+
+[node name="btn_settings" type="Button" parent="CenterContainer2/VBoxContainer" unique_id=2127785095]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Ayarlar"
+script = ExtResource("1_4btvs")
+
+[node name="btn_quit" type="Button" parent="CenterContainer2/VBoxContainer" unique_id=561689669]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Çıkış"
+script = ExtResource("1_fhoep")
+
+[connection signal="pressed" from="CenterContainer2/VBoxContainer/btn_settings" to="CenterContainer2/VBoxContainer/btn_settings" method="_on_pressed"]
+[connection signal="pressed" from="CenterContainer2/VBoxContainer/btn_quit" to="CenterContainer2/VBoxContainer/btn_quit" method="_on_pressed"]

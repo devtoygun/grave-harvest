@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dcbk62nomem0n"]
+
+[ext_resource type="Script" uid="uid://dai8o210y6awr" path="res://script/goMainpage.gd" id="1_likc5"]
+
+[node name="Settings" type="Node2D" unique_id=1160581727]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=677927538]
+offset_right = 1190.0
+offset_bottom = 668.0
+color = Color(0.44705883, 0.31764707, 0.6313726, 0.654902)
+
+[node name="Container" type="Container" parent="." unique_id=1671334345]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_likc5")
+
+[node name="CenterContainer" type="CenterContainer" parent="Container" unique_id=1976297025]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Container/CenterContainer" unique_id=1043730333]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Container/CenterContainer/VBoxContainer" unique_id=1757045220]
+layout_mode = 2
+theme_override_font_sizes/font_size = 51
+text = "GRAVE HARVEST"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Container/CenterContainer/VBoxContainer" unique_id=1448031911]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Container/CenterContainer/VBoxContainer" unique_id=989141102]
+layout_mode = 2
+text = "Ayarlar"
+
+[node name="LinkButton" type="LinkButton" parent="Container/CenterContainer/VBoxContainer" unique_id=1331119250]
+layout_mode = 2
+text = "Geri"
+
+[connection signal="pressed" from="Container/CenterContainer/VBoxContainer/LinkButton" to="Container" method="_on_link_button_pressed"]
